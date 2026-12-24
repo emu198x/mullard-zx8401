@@ -69,4 +69,5 @@ cargo clippy --workspace --all-targets -- -D warnings
 cargo test --workspace
 ```
 
-Licensed GPL-2.0-or-later.
+Licensed under MIT or Apache-2.0, whichever you prefer. The repository's
+`docs/provenance.md` says how we checked the code.
